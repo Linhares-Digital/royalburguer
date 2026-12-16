@@ -6,7 +6,7 @@ const emptyProducts = [];
 const money = value => new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(value);
 
 function App(){
-  const [active,'setActive'] = useState('Todos');
+  const [active,setActive] = useState('Todos');
   const [search,setSearch] = useState('');
   const [cart,setCart] = useState([]);
   const [cartOpen,setCartOpen] = useState(false);
